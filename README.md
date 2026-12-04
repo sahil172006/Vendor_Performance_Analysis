@@ -156,6 +156,6 @@ Automate report generation for monthly insights.
 
 👨‍💻 Author Contact
 
-Shreyas Dhomase
-📧 shreyasdhomase10@gmail.com
-💻 GitHub: https://github.com/Xshreyas
+Sahil Phapale
+📧 phapalesahil73@gmail.com
+💻 GitHub: https://github.com/sahil172006
